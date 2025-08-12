@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(60, 4.8%, 95.9%);
+  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(20, 14.3%, 4.1%);
+  --radius: 0.5rem;
+
+  /* Custom theme colors for crash predictor */
+  --primary: hsl(235, 45%, 14%);
+  --secondary: hsl(217, 76%, 19%);
+  --accent: hsl(217, 76%, 19%);
+  --danger: hsl(348, 83%, 58%);
+  --warning: hsl(39, 85%, 59%);
+  --success: hsl(155, 53%, 48%);
+  --muted: hsl(210, 4%, 64%);
+}
+
+.dark {
+  --background: hsl(235, 45%, 14%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(217, 76%, 19%);
+  --muted-foreground: hsl(210, 4%, 64%);
+  --popover: hsl(235, 45%, 14%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(217, 76%, 19%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(217, 76%, 19%);
+  --input: hsl(217, 76%, 19%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(217, 76%, 19%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(217, 76%, 19%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-inter antialiased bg-primary text-foreground;
+  }
+}
+
+/* Custom utility classes for crash predictor theme */
+@layer utilities {
+  .bg-primary {
+    background-color: hsl(235, 45%, 14%);
+  }
+
+  .bg-secondary {
+    background-color: hsl(217, 76%, 19%);
+  }
+
+  .bg-accent {
+    background-color: hsl(217, 76%, 19%);
+  }
+
+  .bg-danger {
+    background-color: hsl(348, 83%, 58%);
+  }
+
+  .bg-warning {
+    background-color: hsl(39, 85%, 59%);
+  }
+
+  .bg-success {
+    background-color: hsl(155, 53%, 48%);
+  }
+
+  .bg-muted {
+    background-color: hsl(210, 4%, 64%);
+  }
+
+  .text-danger {
+    color: hsl(348, 83%, 58%);
+  }
+
+  .text-warning {
+    color: hsl(39, 85%, 59%);
+  }
+
+  .text-success {
+    color: hsl(155, 53%, 48%);
+  }
+
+  .text-muted {
+    color: hsl(210, 4%, 64%);
+  }
+
+  .border-accent {
+    border-color: hsl(217, 76%, 19%);
+  }
+
+  .border-danger {
+    border-color: hsl(348, 83%, 58%);
+  }
+
+  .font-inter {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Animation classes */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(235, 45%, 14%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(217, 76%, 19%);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(210, 4%, 64%);
+}
